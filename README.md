@@ -4,6 +4,10 @@ A clean, portfolio-ready employee management dashboard built with a simple micro
 
 The project currently includes a professional Next.js frontend and an Express-based Auth Service with JWT authentication. Employee management UI is implemented with local dashboard data and is ready to be connected to a dedicated Employee Service.
 
+## Dashboard Preview
+
+![Employee Dashboard Preview](docs/dashboard-preview.png)
+
 ## Tech Stack
 
 - Frontend: Next.js, React, TypeScript, Tailwind CSS
